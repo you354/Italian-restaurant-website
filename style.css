@@ -1,0 +1,26 @@
+ body {
+      background-image:url("https://wallpaperaccess.com/full/462860.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: repeat-y;
+      font-family: 'Playfair Display', serif;
+      
+    }
+    h1 {
+      font-size: 3em;
+      margin-top: 50px;
+      color: #c65300;
+      text-align: center;
+      font-family: "Playfair Display", serif;
+    }
+    h2 {
+      font-size: 2em;
+      color: #c65300;
+      text-align: center;
+      font-family: "Playfair Display", serif;
+    }
+    
+.center {
+  display: block;
+  margin: 0 auto;
+}
